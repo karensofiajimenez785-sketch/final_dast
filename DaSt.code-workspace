@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"path": "../../Documents/segundo trimestre SENA 3314256/Instruc German/martes/DaSt"
+		},
+		{
+			"path": "../DaSt_netlify_fixed"
+		},
+		{
+			"path": "../DaSt_v2"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "DaSt_netlify_fixed"
+	}
+}
